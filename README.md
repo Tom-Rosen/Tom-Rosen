@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @Tom-Rosen
-- 👀 I’m interested in Computer Science
-- 🌱 I’m currently learning at the University of Madison Wisconsin
-- 📫 You can reach me at trrosen@wisc.edu
+- 👀 I’m interested in Computer Science and Game Design
+- 🌱 I’m currently learning at the University of Wisconsin–Madison
+- 📫 You can reach me at tomrosen8@outlook.com
 
--On my page I've included bits and pecious from various individual and team projects I've worked on over the past few years.
+-On my page, I've included bits and pieces from various individual and team projects I've worked on over the past few years.
 
 -I have many other coding projects spanning various fields and data structures; please message me if you're interested in checking these out!
 
